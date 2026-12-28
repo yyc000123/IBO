@@ -1,0 +1,304 @@
+{
+  "multi": {
+    "1": {
+      "must": ["A", "B", "C", "E"],
+      "mustNot": ["D"],
+      "optional": []
+    },
+    "2": {
+      "must": ["A", "B", "C", "D"],
+      "mustNot": ["E"],
+      "optional": []
+    },
+    "3": {
+      "must": ["A", "C", "D", "E"],
+      "mustNot": ["B"],
+      "optional": []
+    },
+    "4": {
+      "must": ["A", "B", "C", "E"],
+      "mustNot": ["D"],
+      "optional": []
+    },
+    "5": {
+      "must": ["A", "B", "C"],
+      "mustNot": ["D", "E"],
+      "optional": []
+    },
+    "6": {
+      "must": ["C", "D", "E"],
+      "mustNot": ["A", "B"],
+      "optional": []
+    },
+    "7": {
+      "must": ["B", "C", "D"],
+      "mustNot": ["A", "E"],
+      "optional": []
+    },
+    "8": {
+      "must": ["A", "D"],
+      "mustNot": ["B", "C", "E"],
+      "optional": []
+    },
+    "9": {
+      "must": ["C"],
+      "mustNot": ["A", "B", "D", "E"],
+      "optional": []
+    },
+    "10": {
+      "must": ["B", "C", "E"],
+      "mustNot": ["A", "D"],
+      "optional": []
+    },
+    "11": {
+      "must": ["A", "B", "D", "E"],
+      "mustNot": ["C"],
+      "optional": []
+    },
+    "12": {
+      "must": ["D"],
+      "mustNot": ["A", "B", "C", "E"],
+      "optional": []
+    },
+    "13": {
+      "must": ["A", "B", "C", "D", "E"],
+      "mustNot": [],
+      "optional": []
+    },
+    "14": {
+      "must": ["A"],
+      "mustNot": ["D"],
+      "optional": ["B", "C", "E"]
+    },
+    "15": {
+      "must": ["A", "B", "C"],
+      "mustNot": ["D", "E"],
+      "optional": []
+    },
+    "16": {
+      "must": ["B", "C"],
+      "mustNot": ["A", "D", "E"],
+      "optional": []
+    },
+    "17": {
+      "must": ["C"],
+      "mustNot": ["A", "B", "D", "E"],
+      "optional": []
+    },
+    "18": {
+      "must": ["E"],
+      "mustNot": ["A", "B", "C", "D"],
+      "optional": []
+    },
+    "19": {
+      "must": ["D"],
+      "mustNot": ["A", "B", "C", "E"],
+      "optional": []
+    },
+    "20": {
+      "must": ["D", "E"],
+      "mustNot": ["A", "B", "C"],
+      "optional": []
+    },
+    "21": {
+      "must": ["C", "D", "E"],
+      "mustNot": ["A", "B"],
+      "optional": []
+    },
+    "22": {
+      "must": ["A", "C", "D"],
+      "mustNot": ["B", "E"],
+      "optional": []
+    },
+    "23": {
+      "must": ["C", "D"],
+      "mustNot": ["A", "B", "E"],
+      "optional": []
+    },
+    "24": {
+      "must": ["C"],
+      "mustNot": ["A", "B", "D", "E"],
+      "optional": []
+    },
+    "25": {
+      "must": ["D"],
+      "mustNot": ["A", "B", "C", "E"],
+      "optional": []
+    },
+    "26": {
+      "must": ["A", "E"],
+      "mustNot": ["B", "C", "D"],
+      "optional": []
+    },
+    "27": {
+      "must": ["D"],
+      "mustNot": ["A", "B", "C", "E"],
+      "optional": []
+    },
+    "28": {
+      "must": ["B", "C"],
+      "mustNot": ["A", "D", "E"],
+      "optional": []
+    },
+    "29": {
+      "must": ["A", "B", "C", "D"],
+      "mustNot": ["E"],
+      "optional": []
+    },
+    "30": {
+      "must": ["E"],
+      "mustNot": ["A", "B", "C", "D"],
+      "optional": []
+    },
+    "31": {
+      "must": ["A", "B", "D", "E"],
+      "mustNot": ["C"],
+      "optional": []
+    },
+    "32": {
+      "must": ["B"],
+      "mustNot": ["A", "C", "D", "E"],
+      "optional": []
+    },
+    "33": {
+      "must": ["B"],
+      "mustNot": ["A", "C", "D", "E"],
+      "optional": []
+    },
+    "34": {
+      "must": ["B", "C", "D"],
+      "mustNot": ["A", "E"],
+      "optional": []
+    },
+    "35": {
+      "must": ["B", "C"],
+      "mustNot": ["A", "D", "E"],
+      "optional": []
+    },
+    "36": {
+      "must": ["A", "C"],
+      "mustNot": ["B", "D", "E"],
+      "optional": []
+    },
+    "37": {
+      "must": ["C", "D", "E"],
+      "mustNot": ["A", "B"],
+      "optional": []
+    },
+    "38": {
+      "must": ["A", "C"],
+      "mustNot": ["B", "D", "E"],
+      "optional": []
+    },
+    "39": {
+      "must": ["B", "C"],
+      "mustNot": ["A", "D", "E"],
+      "optional": []
+    },
+    "40": {
+      "must": ["D"],
+      "mustNot": ["A", "B", "C", "E"],
+      "optional": []
+    },
+    "41": {
+      "must": ["E"],
+      "mustNot": ["A", "B", "C", "D"],
+      "optional": []
+    },
+    "42": {
+      "must": ["A", "C"],
+      "mustNot": ["B", "D", "E"],
+      "optional": []
+    },
+    "43": {
+      "must": ["D"],
+      "mustNot": ["A", "B", "C", "E"],
+      "optional": []
+    },
+    "44": {
+      "must": ["B", "C", "D", "E"],
+      "mustNot": ["A"],
+      "optional": []
+    },
+    "45": {
+      "must": ["C", "E"],
+      "mustNot": ["A", "B", "D"],
+      "optional": []
+    },
+    "46": {
+      "must": ["B", "E"],
+      "mustNot": ["A", "C", "D"],
+      "optional": []
+    },
+    "47": {
+      "must": ["B", "C"],
+      "mustNot": ["A", "D", "E"],
+      "optional": []
+    },
+    "48": {
+      "must": ["D"],
+      "mustNot": ["A", "B", "C", "E"],
+      "optional": []
+    },
+    "49": {
+      "must": ["A"],
+      "mustNot": ["B", "C", "D", "E"],
+      "optional": []
+    },
+    "50": {
+      "must": ["B"],
+      "mustNot": ["A", "C", "D", "E"],
+      "optional": []
+    },
+    "51": {
+      "must": ["B"],
+      "mustNot": ["A", "C", "D", "E"],
+      "optional": []
+    },
+    "52": {
+      "must": ["D"],
+      "mustNot": ["A", "B", "C", "E"],
+      "optional": []
+    },
+    "53": {
+      "must": ["A", "C", "E"],
+      "mustNot": ["D"],
+      "optional": ["B"]
+    },
+    "54": {
+      "must": ["B", "C"],
+      "mustNot": ["A", "D", "E"],
+      "optional": []
+    },
+    "55": {
+      "must": ["B", "E"],
+      "mustNot": ["A", "C", "D"],
+      "optional": []
+    },
+    "56": {
+      "must": ["D"],
+      "mustNot": ["A", "B", "C", "E"],
+      "optional": []
+    },
+    "57": {
+      "must": ["C"],
+      "mustNot": ["A", "B", "D", "E"],
+      "optional": []
+    },
+    "58": {
+      "must": ["C", "E"],
+      "mustNot": ["A", "B", "D"],
+      "optional": []
+    },
+    "59": {
+      "must": ["B"],
+      "mustNot": ["A", "C", "D", "E"],
+      "optional": []
+    },
+    "60": {
+      "must": ["A", "C"],
+      "mustNot": ["B", "D", "E"],
+      "optional": []
+    }
+  }
+}
