@@ -2,7 +2,7 @@
 <html lang="zh-TW">
 <head>
 <meta charset="UTF-8">
-<title></title>
+<title>生奧線上測驗網站</title>
 
 
 
@@ -67,34 +67,114 @@ html, body {
 document.getElementById("title").innerHTML = `<h1>生物奧林匹亞初賽試題</h1>` ;
 
 const menu = document.getElementById("menu");
-/*
+
 const years = ["1999A", "1999B", "2000A", "2000B"];
-for (let y = 2001; y <= 2025; y++) {                                                                                        // the last year
+for (let y = 2002; y <= 2026; y++) {                                                                                                               // the last year
     years.push(String(y));
 }
-*/
-const years = ["1999A", "1999B","2007", "2025"] ;
 	
-const total_questions = [80, 40,60, 60] ;                                                                                          // the numbers of the questions
+const total_questions = [80, 40, 80, 40, 80, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60] ;     // the numbers of the questions
 
-const total_options = [4, 4,5, 5] ;                                                                                              // the numbers of the options
+const total_options = [4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5] ;                                    // the numbers of the options
 
-const multi_or_not = [0, 1,1, 1] ;                                                                                               // 單選題0多選題1
+const multi_or_not = [0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] ;                                     // 單選題0多選題1
 
-const urls = [                                                                                                              // the url of pdf
-	"https://tpmso.org/ibo/wp-content/uploads/2022/07/1999_1st_exam_A.pdf",
-	"https://tpmso.org/ibo/wp-content/uploads/2022/07/1999_1st_exam_B.pdf",
-	"https://tpmso.org/ibo/wp-content/uploads/2022/07/2007_1st_exam.pdf",
-	"https://tpmso.org/ibo/wp-content/uploads/2025/09/2025_1st_exam-.pdf"
+const urls = [                                                                                                                                     // the url of pdf
+	"https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/1999_1st_exam_A.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/1999_1st_exam_B.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2000_1st_exam_A.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2000_1st_exam_B.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2002_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2003_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2004_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2005_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2006_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2007_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2008_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2009_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2010_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2011_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2012_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2013_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2014_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2015_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2016_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2017_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2018_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2019_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2020_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2021_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/12/2022_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2023/11/2023_1st_exam.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2024/09/2024_1st_exam-.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2025/09/2025_1st_exam-.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2026/09/2026_1st_exam.pdf"
 ] ;
 
-const total_points = [80, 80,120, 120] ;                                                                                            // the total scores of the exam
+const answerurls = [                                                                                                // the url of answer
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/1999_1st_answer_A.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/1999_1st_answer_B.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2000_1st_answer_A.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2000_1st_answer_B.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2002_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2003_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2004_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2005_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2006_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2007_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2008_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2009_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2010_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2011_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2012_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2013_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2014_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2015_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2016_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2017_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2018_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2019_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2020_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2021_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/12/2022_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2023/11/2023_1st_answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2023/11/2024_1st_Answer.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2025/09/2025_1st_Answer-.pdf",
+    "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2026/09/2026_1st_Answer.pdf"
+] ;
 
-const url_of_detailed_explanation = [                                                                                       // the url of the detailed explanation
-	"https://tpmso.org/ibo/index.php/first-round-selection/",
-	"https://tpmso.org/ibo/index.php/first-round-selection/",
-	"https://tpmso.org/ibo/index.php/first-round-selection/",
-	"https://tpmso.org/ibo/index.php/first-round-selection/"
+const total_points = [80, 80, 100, 80, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120] ;     // the total scores of the exam
+
+const url_of_detailed_explanation = [                                                                                                                                     // the url of the detailed explanation
+	"https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
+    "https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/"
 ] ;
 
 let pos = 0 ;
@@ -246,6 +326,9 @@ async function checkAnswer(btn) {
 	}
 
     document.getElementById("result").innerHTML += `👍👍👍分數：${Math.round(score*10)/10} / ${total_points[pos]}👍👍👍<br><br>` ;
+
+    document.getElementById("result").innerHTML += `
+    <a href="${answerurls[pos]}" target="_blank">答案</a><br>`;
 
     document.getElementById("result").innerHTML += `
     <a href="${url_of_detailed_explanation[pos]}" target="_blank">詳解</a><br>`;
