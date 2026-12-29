@@ -111,7 +111,7 @@ const urls = [                                                                  
     "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2026/09/2026_1st_exam.pdf"
 ] ;
 
-const answerurls = [                                                                                                // the url of answer
+const answerurls = [                                                                                                                               // the url of answer
     "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/1999_1st_answer_A.pdf",
     "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/1999_1st_answer_B.pdf",
     "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2022/07/2000_1st_answer_A.pdf",
@@ -143,7 +143,7 @@ const answerurls = [                                                            
     "https://tpmso.k12ea.gov.tw/ibo/wp-content/uploads/2026/09/2026_1st_Answer.pdf"
 ] ;
 
-const total_points = [80, 80, 100, 80, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120] ;     // the total scores of the exam
+const total_points = [80, 80, 100, 80, 160, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120] ;     // the total scores of the exam
 
 const url_of_detailed_explanation = [                                                                                                                                     // the url of the detailed explanation
 	"https://www.fg.tp.edu.tw/news/%e6%9c%ac%e6%a0%a1%e5%ad%b8%e7%94%9f%e5%8f%83%e8%88%87%e5%9c%8b%e9%9a%9b%e7%94%9f%e7%89%a9%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%ef%bc%88ibo%ef%bc%89%ef%bc%8c%e6%88%90%e7%b8%be/",
@@ -354,7 +354,7 @@ function countScore(selected, rule, question_number){
 	}
 	
 	let score = 0 ;
-    let flag = true ;
+    let flag = false ;
 
     for(const opt of rule.answers){
         let cnt = 0 ;
@@ -370,6 +370,7 @@ function countScore(selected, rule, question_number){
         if(diff==0){
             if(pos==0 || (pos==2 && question_number<=60)) cnt = 1 ;
             else cnt = 2 ;
+            flag = true ;
         }
         else if(pos!=0 && pos!=2){
             if(diff==1) cnt = 1.2 ;
