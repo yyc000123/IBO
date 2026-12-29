@@ -1,0 +1,184 @@
+{
+  "multi": {
+    "1": {
+      "answers": ["BCE"]
+    },
+    "2": {
+      "answers": ["ACDE", "ADE"]
+    },
+    "3": {
+      "answers": ["ACDE"]
+    },
+    "4": {
+      "answers": ["BC"]
+    },
+    "5": {
+      "answers": ["ACE"]
+    },
+    "6": {
+      "answers": ["ABD"]
+    },
+    "7": {
+      "answers": ["DE"]
+    },
+    "8": {
+      "answers": ["CE"]
+    },
+    "9": {
+      "answers": ["BDE"]
+    },
+    "10": {
+      "answers": ["ABCE"]
+    },
+    "11": {
+      "answers": ["BCDE"]
+    },
+    "12": {
+      "answers": ["ACDE"]
+    },
+    "13": {
+      "answers": ["BCD"]
+    },
+    "14": {
+      "answers": ["ADE"]
+    },
+    "15": {
+      "answers": ["ADE"]
+    },
+    "16": {
+      "answers": ["DE"]
+    },
+    "17": {
+      "answers": ["ABE"]
+    },
+    "18": {
+      "answers": ["AC"]
+    },
+    "19": {
+      "answers": ["BDE"]
+    },
+    "20": {
+      "answers": ["ACD"]
+    },
+    "21": {
+      "answers": ["ADE"]
+    },
+    "22": {
+      "answers": ["CDE"]
+    },
+    "23": {
+      "answers": ["AD", "D"]
+    },
+    "24": {
+      "answers": ["CE"]
+    },
+    "25": {
+      "answers": ["ABCE"]
+    },
+    "26": {
+      "answers": ["DE"]
+    },
+    "27": {
+      "answers": ["ACDE"]
+    },
+    "28": {
+      "answers": ["B"]
+    },
+    "29": {
+      "answers": ["BE"]
+    },
+    "30": {
+      "answers": ["AC"]
+    },
+    "31": {
+      "answers": ["BCE"]
+    },
+    "32": {
+      "answers": ["BCD"]
+    },
+    "33": {
+      "answers": ["ABD"]
+    },
+    "34": {
+      "answers": ["A"]
+    },
+    "35": {
+      "answers": ["AB"]
+    },
+    "36": {
+      "answers": ["ABDE"]
+    },
+    "37": {
+      "answers": ["BE"]
+    },
+    "38": {
+      "answers": ["AE", "ABE"]
+    },
+    "39": {
+      "answers": ["AD"]
+    },
+    "40": {
+      "answers": ["AE"]
+    },
+    "41": {
+      "answers": ["BCD"]
+    },
+    "42": {
+      "answers": ["ABD"]
+    },
+    "43": {
+      "answers": ["AB"]
+    },
+    "44": {
+      "answers": ["CDE"]
+    },
+    "45": {
+      "answers": ["ACD"]
+    },
+    "46": {
+      "answers": ["BC"]
+    },
+    "47": {
+      "answers": ["BCE"]
+    },
+    "48": {
+      "answers": ["DE"]
+    },
+    "49": {
+      "answers": ["ACD"]
+    },
+    "50": {
+      "answers": ["BCE"]
+    },
+    "51": {
+      "answers": ["AC"]
+    },
+    "52": {
+      "answers": ["BCD"]
+    },
+    "53": {
+      "answers": ["E"]
+    },
+    "54": {
+      "answers": ["AC"]
+    },
+    "55": {
+      "answers": ["AE"]
+    },
+    "56": {
+      "answers": ["B"]
+    },
+    "57": {
+      "answers": ["AD"]
+    },
+    "58": {
+      "answers": ["ABDE"]
+    },
+    "59": {
+      "answers": ["ABCD"]
+    },
+    "60": {
+      "answers": ["AD"]
+    }
+  }
+}
