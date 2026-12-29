@@ -1,204 +1,124 @@
 {
   "multi": {
     "1": {
-      "must": ["A", "B", "C", "E"],
-      "mustNot": ["D"],
-      "optional": []
+      "answers": ["ABCE"]
     },
     "2": {
-      "must": ["A", "B", "C"],
-      "mustNot": ["D", "E"],
-      "optional": []
+      "answers": ["ABC"]
     },
     "3": {
-      "must": ["C", "E"],
-      "mustNot": ["A", "B", "D"],
-      "optional": []
+      "answers": ["CE"]
     },
     "4": {
-      "must": ["B", "D"],
-      "mustNot": ["A", "C", "E"],
-      "optional": []
+      "answers": ["BD"]
     },
     "5": {
-      "must": ["D"],
-      "mustNot": ["A", "B", "C", "E"],
-      "optional": []
+      "answers": ["D"]
     },
     "6": {
-      "must": ["B", "C", "D"],
-      "mustNot": ["A", "E"],
-      "optional": []
+      "answers": ["BCD"]
     },
     "7": {
-      "must": ["A", "C"],
-      "mustNot": ["B", "D", "E"],
-      "optional": []
+      "answers": ["AC"]
     },
     "8": {
-      "must": ["A", "B", "C", "E"],
-      "mustNot": ["D"],
-      "optional": []
+      "answers": ["ABCE"]
     },
     "9": {
-      "must": ["B", "C", "E"],
-      "mustNot": ["A", "D"],
-      "optional": []
+      "answers": ["BCE"]
     },
     "10": {
-      "must": ["A", "E"],
-      "mustNot": ["B", "C", "D"],
-      "optional": []
+      "answers": ["AE"]
     },
     "11": {
-      "must": ["B"],
-      "mustNot": ["A", "C", "D", "E"],
-      "optional": []
+      "answers": ["B"]
     },
     "12": {
-      "must": ["A", "B", "E"],
-      "mustNot": ["C", "D"],
-      "optional": []
+      "answers": ["ABE"]
     },
     "13": {
-      "must": ["A", "C", "E"],
-      "mustNot": ["B", "D"],
-      "optional": []
+      "answers": ["ACE"]
     },
     "14": {
-      "must": ["A", "C", "E"],
-      "mustNot": ["B", "D"],
-      "optional": []
+      "answers": ["ACE"]
     },
     "15": {
-      "must": ["A", "D"],
-      "mustNot": ["B", "C", "E"],
-      "optional": []
+      "answers": ["AD"]
     },
     "16": {
-      "must": ["A", "D"],
-      "mustNot": ["B", "C", "E"],
-      "optional": []
+      "answers": ["AD"]
     },
     "17": {
-      "must": ["A", "C", "D", "E"],
-      "mustNot": ["B"],
-      "optional": []
+      "answers": ["ACDE"]
     },
     "18": {
-      "must": ["A", "B", "C", "E"],
-      "mustNot": ["D"],
-      "optional": []
+      "answers": ["ABCE"]
     },
     "19": {
-      "must": ["A", "E"],
-      "mustNot": ["B", "C", "D"],
-      "optional": []
+      "answers": ["AE"]
     },
     "20": {
-      "must": ["B", "C", "D", "E"],
-      "mustNot": ["A"],
-      "optional": []
+      "answers": ["BCDE"]
     },
     "21": {
-      "must": ["A", "C", "D", "E"],
-      "mustNot": ["B"],
-      "optional": []
+      "answers": ["ACDE"]
     },
     "22": {
-      "must": ["B", "D"],
-      "mustNot": ["A", "C", "E"],
-      "optional": []
+      "answers": ["BD"]
     },
     "23": {
-      "must": ["B", "C"],
-      "mustNot": ["A", "D", "E"],
-      "optional": []
+      "answers": ["BC"]
     },
     "24": {
-      "must": ["A", "D"],
-      "mustNot": ["B", "C", "E"],
-      "optional": []
+      "answers": ["AD"]
     },
     "25": {
-      "must": ["D", "E"],
-      "mustNot": ["A", "B", "C"],
-      "optional": []
+      "answers": ["DE"]
     },
     "26": {
-      "must": ["D"],
-      "mustNot": ["A", "B", "C", "E"],
-      "optional": []
+      "answers": ["D"]
     },
     "27": {
-      "must": ["B", "C", "D"],
-      "mustNot": ["A", "E"],
-      "optional": []
+      "answers": ["BCD"]
     },
     "28": {
-      "must": ["C"],
-      "mustNot": ["A", "B", "D", "E"],
-      "optional": []
+      "answers": ["C"]
     },
     "29": {
-      "must": ["A"],
-      "mustNot": ["B", "C", "D", "E"],
-      "optional": []
+      "answers": ["A"]
     },
     "30": {
-      "must": ["B", "D"],
-      "mustNot": ["A", "C", "E"],
-      "optional": []
+      "answers": ["BD"]
     },
     "31": {
-      "must": ["B", "D"],
-      "mustNot": ["A", "C", "E"],
-      "optional": []
+      "answers": ["BD"]
     },
     "32": {
-      "must": ["B", "D"],
-      "mustNot": ["A", "C", "E"],
-      "optional": []
+      "answers": ["BD"]
     },
     "33": {
-      "must": ["C"],
-      "mustNot": ["A", "B", "D", "E"],
-      "optional": []
+      "answers": ["C"]
     },
     "34": {
-      "must": ["C"],
-      "mustNot": ["A", "B", "D", "E"],
-      "optional": []
+      "answers": ["C"]
     },
     "35": {
-      "must": ["B"],
-      "mustNot": ["A", "C", "D", "E"],
-      "optional": []
+      "answers": ["B"]
     },
     "36": {
-      "must": ["A"],
-      "mustNot": ["B", "C", "D", "E"],
-      "optional": []
+      "answers": ["A"]
     },
     "37": {
-      "must": ["A", "D"],
-      "mustNot": ["B", "C", "E"],
-      "optional": []
+      "answers": ["AD"]
     },
     "38": {
-      "must": ["A", "E"],
-      "mustNot": ["B", "C", "D"],
-      "optional": []
+      "answers": ["AE"]
     },
     "39": {
-      "must": ["C", "D"],
-      "mustNot": ["A", "B", "E"],
-      "optional": []
+      "answers": ["CD"]
     },
     "40": {
-      "must": ["A"],
-      "mustNot": ["B", "C", "D", "E"],
-      "optional": []
+      "answers": ["A"]
     }
   }
 }
