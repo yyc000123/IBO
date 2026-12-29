@@ -316,7 +316,9 @@ async function checkAnswer(btn) {
 
 			if(temp.flag) document.getElementById("result").innerHTML += `第${q}題：正確✅<br>` ;
 			else document.getElementById("result").innerHTML += `第${q}題：錯誤❌<br>`;
-            if (Object.keys(rule).length == 32) document.getElementById("result").innerHTML += "送分";
+            if(selected.length==0) document.getElementById("result").innerHTML += `未作答`;
+            else document.getElementById("result").innerHTML += `你的答案：${selected}`;
+            if (rule.answers.length==32) document.getElementById("result").innerHTML += `送分`;
 			else document.getElementById("result").innerHTML += `正確答案：${rule.answers.join(" ")}` ;
 			document.getElementById("result").innerHTML += `<br><br>` ;
 	
